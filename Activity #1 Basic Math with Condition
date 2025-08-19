@@ -1,0 +1,32 @@
+public class IfElseandArithmetic {
+    public static void main(String[] args) {
+        int x = 1540;
+        int y = 1300;
+
+        // Arithmetic process
+        int sum = x + y;
+        int subtraction = x - y;
+        int multiplication = x * y;
+        int modulus = x % y;
+        double division = (double) x / y;
+
+        System.out.println("x = " + x);
+        System.out.println("y = " + y);
+        System.out.println("Sum = " + sum);
+        System.out.println("Subtraction = " + subtraction);
+        System.out.println("Multiplication = " + multiplication);
+        System.out.println("Modulus = " + modulus);
+        System.out.println("Division = " + division);
+        
+        System.out.println("-------------------------------");
+
+        // If Else Condition
+        if (x > y) {
+            System.out.println("x is greater than y");
+        } else if (x < y) {
+            System.out.println("x is less than y");
+        } else {
+            System.out.println("x is equal to y");
+        }
+    }
+}
